@@ -1,32 +1,41 @@
-
-programa //Alberto Malafaia
+programa
 {
     inclua biblioteca Util
 
-    funcao  sortear(inteiro matriz[][])
+    funcao sortear(inteiro matriz[][])
     {
-       para(inteiro l = 0; l < 4; l++)
+        para(inteiro l = 0; l < 4; l++)
         {
             para(inteiro c = 0; c < 4; c++)
             {
-            	matriz[l][c] = Util.sorteia(-10, 10)
-            }		    
-         }
-    
+                matriz[l][c] = Util.sorteia(-10, 10)
+            }
+        }
+    }
+
+    funcao exibir(inteiro matriz[][])
+    {
+        para(inteiro l = 0; l < 4; l++)
+        {
+            para(inteiro c = 0; c < 4; c++)
+            {
+                escreva(matriz[l][c], "\t")
+            }
+            escreva("\n")
+        }
     }
 
     funcao inicio()
     {
-        inteiro matriz [4][4]
+        inteiro matriz[4][4]
         inteiro menor = 0, maior = 0
 
-	   sortear(matriz)
-       
+        sortear(matriz)
+
         para(inteiro L = 0; L < 4; L++)
         {
             para(inteiro C = 0; C < 4; C++)
             {
-
                 se(L == 0 e C == 0)
                 {
                     maior = matriz[L][C]
@@ -44,21 +53,24 @@ programa //Alberto Malafaia
                         menor = matriz[L][C]
                     }
                 }
-
             }
-		}
-		escreva("\nO menor valor dessa matriz é: ", menor)
-          escreva("\nO maior valor dessa matriz é: ", maior)
-        
-	  }
-}  
+        }
 
+        escreva("================================\n\n")
+        exibir(matriz)
+
+        escreva("\n================================\n")
+        escreva("Menor valor da matriz: ", menor, "\n")
+        escreva("Maior valor da matriz: ", maior, "\n")
+        escreva("================================\n")
+    }
+}
 /* $$$ Portugol Studio $$$ 
  * 
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 828; 
+ * @POSICAO-CURSOR = 1310; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
